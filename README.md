@@ -1,6 +1,6 @@
 # 🌟 Math Magic Playground 🌟  
 
-------
+
 
 ### ⚡ **Hook**  
 🚀 *Did you know?* — 100% of coders secretly love bending numbers until they scream math truths!  
